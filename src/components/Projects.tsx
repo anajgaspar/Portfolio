@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { useInView } from 'react-intersection-observer';
-import { CircleX, Info, X } from 'lucide-react';
+import { Info, X } from 'lucide-react';
 import { FiGithub } from 'react-icons/fi';
 
 interface Project {
